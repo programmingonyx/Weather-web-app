@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Weather App Web</title>
+  <!-- HTML -->
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/tailwind.min.css"/>
+  <!-- font awesome link-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <!-- load faster -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com"crossorigin/>
+</head>
+
+<body>
+  <div class="card p-4 w-full h-screen">
+    <div class="search-bar flex justify-center items-center">
+      <input type="text" class="search" class="p-2" placeholder="Enter a city name">
+      <p class="error">Invalid city name</p>
+      <button class="flex searchBtn justify-center items-center border-rounded ml-4"><i class="fas fa-search"></i>
+</button>
+    </div>
+    <div class="weather mt-8">
+      <img class="weather-img" src="/bg.png" alt="" />
+      <h2 class="temp text-center">--</h2>
+      <h2 class="city text-center">--</h2>
+      <div class="details grid grid-cols-2">
+        <div class="col">
+          <img src="/humid.png" alt="humid" />
+          <h2 class="humidity text-center">--</h2>
+          <h2 class="text-center">Humidity</h2>
+        </div>
+        <div class="col wind-speed">
+          <img  src="/windspeed.png" alt="" />
+          <p class="text-center wind">--</p>
+          <p class="text-center">Windspeed</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Project -->
+  <script src="main.js"></script>
+</body>
+</html>
